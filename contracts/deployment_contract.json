@@ -1,0 +1,9 @@
+{
+    "deploymentId": "ppos-local-dev-001",
+    "profile": "multi_tenant_managed_cloud",
+    "serviceTier": "enterprise",
+    "region": "europe-west1",
+    "tenantIsolation": "logical",
+    "upgradeMode": "staged_rollout",
+    "supportModel": "provider_managed"
+}
